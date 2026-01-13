@@ -1,0 +1,32 @@
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+*.spec
+
+# Node.js
+node_modules/
+dist/
+build/
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# Backend specific
+celerybeat-schedule
+dump.rdb
+
+# Media
+*.mp4
+*.mp3
+*.png
+!logo.png

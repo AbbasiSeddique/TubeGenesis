@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+celery[redis]
+python-dotenv
+requests
+# Real Services
+google-generativeai
+gTTS
+moviepy
+pydantic
+pydantic-settings
+uuid
