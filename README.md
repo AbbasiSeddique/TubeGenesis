@@ -150,5 +150,5 @@ Distributed under the MIT License. See `LICENSE` for more information.
 ---
 
 <div align="center">
-  <sub>Built with ❤️ by System Architect</sub>
+  <sub>Built with ❤️ by Seddique</sub>
 </div>
